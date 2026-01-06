@@ -12,7 +12,7 @@ manifest:
   projects:
     - name: zephyr
       remote: github
-      revision: b3f9eedf8af05ce2db1aef1de5b8d34adf797f09
+      revision: f294cc096e909c2f6145dfc8e730c3f1b9fc2137
       import:
         name-whitelist:
           - mcumgr
@@ -21,9 +21,9 @@ manifest:
           - mbedtls
     - name: cerberus
       remote: github
-      revision: 0a4ad308aa60606a55cdae86e117afa06ad97c86
+      revision: c1d511b81e754999edd4e0f8f8a0c871fcad5473
       path: middlewares/cerberus
     - name: mcuboot
       remote: github
-      revision: 08fb1a46db5e84b91f0eb34d7ae2faac8b53030f
+      revision: 41acdc7a9790893237e33e142a6e5cf0bfe2871d
       path: bootloader/mcuboot
